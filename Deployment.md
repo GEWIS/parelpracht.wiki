@@ -7,7 +7,7 @@ Building the images is fairly easy. Of course, you will need Docker for this.
 3. Go in the `parelpracht-client` folder and run `docker-compose build`. This will build both repositories into an image.
 
 # Running the stack
-1. Set all environment variables, as [https://github.com/GEWIS/parelpracht-server/wiki/Environment-variables](described in the Server wiki).
+1. Set all environment variables, as [described in the Server wiki](https://github.com/GEWIS/parelpracht-server/wiki/Environment-variables).
 2. Change the image locations accordingly. This is not necessary if you do not want to push the images to a registry.
 3. If you need a database, uncomment the database service.
 4. Run `docker-compose up`.
